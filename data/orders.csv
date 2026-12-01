@@ -1,0 +1,15 @@
+OrderID,CustomerID,ProductID,OrderDate,Quantity,Status
+1001,1,201,2026-01-05,2,Completed
+1002,2,202,2026-01-08,1,Completed
+1003,1,203,2026-01-12,3,Cancelled
+1004,3,201,2026-01-15,1,Completed
+1005,4,204,2026-02-02,2,Completed
+1006,2,203,2026-02-10,,Completed
+1007,5,202,2026-02-14,4,Completed
+1008,3,204,2026-02-18,1,Cancelled
+1009,4,201,2026-03-01,3,Completed
+1010,1,202,2026-03-05,2,Completed
+1010,1,202,2026-03-05,2,Completed
+1011,5,203,2026-03-12,1,Completed
+1012,2,204,2026-03-20,2,Completed
+1013,6,205,2026-03-25,1,Completed
